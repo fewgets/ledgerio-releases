@@ -1,4 +1,4 @@
-# Ledgerio releases
+# Ledgerio releases 
 
 Downloads and the automatic-update feed for the Ledgerio desktop app. No source code here.
 
